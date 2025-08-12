@@ -1,0 +1,333 @@
+.content{
+ background-color: #ecf6f8;
+}
+.transition-shadow {
+  transition: all 0.3s ease-in-out;
+}
+
+.hover-shadow-lg:hover {
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+  transform: translateY(-5px);
+}
+.choose{
+  background-color: rgb(255, 210, 125);
+  /* background-color: black; */
+}
+.category{
+  background-color: rgb(243, 241, 241);
+}
+/* .navbar{
+    background-color: rgb(255, 210, 125);
+
+} */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 100%;
+}
+.cate{
+  /* background-color: rgb(255, 186, 102); */
+  background-color: rgb(245, 245, 245); 
+}
+
+
+.saree-card {
+  border: none;
+  transition: transform 0.2s ease-in-out;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.saree-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.products{
+  transition: transform 0.2s ease-in-out;
+}
+.products:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+}
+.saree-card .card-img-top {
+  height: 240px;
+  object-fit: cover;
+  width: 100%;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background-color: #e53935;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.saree-card .card-body h6 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.saree-card .card-body p {
+  font-size: 0.9rem;
+}
+
+.saree-card button {
+  /* background-color: #e91e63; */
+  border: none;
+  color: black;
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+
+
+
+  /* background: url("concentrated-housewife-ironing-wrinkled-clothes-ironing-board.jpg") no-repeat center center; */
+/* .carousel1 {
+  background: url("close-up-woman-holding-iron.jpg") no-repeat center center;
+  background-size: contain; 
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 80vh;
+} */
+
+/* 
+.carousel1 {
+  background: url("man-ironing-suit-shirt-close-up.jpg") no-repeat center center;
+  background-size: cover;     
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 80vh;
+} */
+.carousel1 {
+  background: url("man-ironing-suit-shirt-close-up.jpg") no-repeat center center;
+  background-size: cover; /* Shows full image without cropping */
+  background-color: black;  /* Optional: fill empty space */
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 80vh;
+}
+
+
+
+.carousel2{
+    background: url("motor.jpg") no-repeat center center;
+
+}
+
+.nav-link{
+  /* color: whitesmoke; */
+  /* color: maroon; */
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.product{
+ background-color: rgb(249, 247, 247); 
+}
+ .card-img-top{
+  background:url("https://tse3.mm.bing.net/th/id/OIP.8rSPC3ovjMB09aG5yimZjQHaDf?pid=Api&P=0&h=180");
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .details{
+  background:url("https://tse3.mm.bing.net/th/id/OIP.8rSPC3ovjMB09aG5yimZjQHaDf?pid=Api&P=0&h=180");
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .exp{
+  background-color: #002838;
+  color: white;
+ }
+ .exp:hover{
+  background-color: #002838;
+  color: white;
+ }
+ .footer{
+  color: #002838;
+ }
+ .notification{
+  display: flex;
+  
+ }
+ .check{
+  /* background-color: rgb(67, 12, 12); */
+ }
+ .footer{
+  background-color: rgb(228, 225, 225);
+ }
+ h1{
+  color:#002838 ;
+ }
+ .shopbtn{
+  background-color: #002838;
+ }
+ .carousel3{
+  background: url("pic.jpg");
+    background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .chooseus{
+  /* background-color: #002838; */
+    background-color: #e5f7f9;
+    color: white;
+
+  color: rgb(9, 8, 8);
+ }
+ .bg{
+  background-color: #c7e4f0;
+  padding: 15px;
+ }
+ .imge{
+  background: url("side-view-female-mid-section-ironing-shirt-home.jpg");
+ }
+ .nav{
+  background-color: #fde9e9;
+   /* background-color: #fde9e9, */
+
+ }
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.btn {
+  border-radius: 0.5rem;
+}
+.ourproduct{
+    background-color: #fcf0f0;
+
+}
+/* .ourproduct p {
+  transition: all 0.2s ease;
+}
+
+.ourproduct p:hover {
+  text-decoration: underline;
+} */
+/* .text-center:hover .category-name {
+  text-decoration: underline;
+}
+.category-name {
+  transition: text-decoration 0.3s ease;
+} */
+/* .image-wrapper:hover + .category-name {
+  text-decoration: underline;
+}
+.category-name {
+  transition: text-decoration 0.2s ease;
+} */
+.category-name {
+  position: relative;
+  display: inline-block;
+  color: maroon;
+}
+
+/* Initial hidden underline */
+.category-name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 4px;
+  background-color: maroon;
+  transition: width 0.4s ease;
+}
+
+/* When image is hovered, animate the underline */
+.image-wrapper:hover + .category-name::after {
+  width: 100%;
+}
+.hero-btn {
+  background-color: maroon;
+  color: white;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #a00000;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  transition: transform 0.4s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 767px) {
+  .hero-image {
+    width: 90%;
+    margin-top: 2rem;
+  }
+}
+.browse{
+  color: #fde9e9;
+}
+.why-choose-us {
+  background: url("modern-brewery-factory-interior-pipe-lines-other-equipment-tool-plant-workshop-industrial-background-metal-pipes-closeup-industrial-plant-inside-view-maze-pipes-background.jpg") no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+
+.why-choose-us .overlay {
+  background: rgba(0, 0, 0, 0.6); /* dark overlay for readability */
+  padding: 50px 0;
+}
+
+.why-choose-us h2 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.why-choose-us h5 {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
+.why-choose-us i {
+  color: #f8c146; /* Gold */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.why-choose-us i:hover {
+  transform: scale(1.2);
+  color: #ffdd66;
+}
+/* ....................... */
+
+.contact-hero{
+  background-image: url("high-angle-shot-beautiful-forest-with-lot-green-trees-enveloped-fog-new-zealand.jpg");
+}
